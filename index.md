@@ -1,6 +1,6 @@
 # FM Boost privacy policy
 
-Last updated: 6 December 2026 (1.4.1)
+Last updated: 6 December 2026 (1.4)
 
 FM Boost processes playback and player information on your device. The app does not send or share this information.
 
